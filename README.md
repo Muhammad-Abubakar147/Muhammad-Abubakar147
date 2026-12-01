@@ -71,11 +71,8 @@ Here are some of the certifications and achievements I have earned. :
 <h2>International Certificates🎖️</h2>
 
 - **[Harvard University](https://www.harvard.edu/)** Successfully secured **1st place in Harvard University's CS50x Puzzle Day 2026** as part of a collaborative team of four, **solving all 10 puzzles** and demonstrating logical reasoning, analytical thinking, problem-solving skills, and effective teamwork. [🔗 Certificate](https://cs50.harvard.edu/certificates/511c117b-3c13-4b8d-85a1-1cd97ecf0233)
-
 - **[Sylor Academy](https://www.saylor.org/Home)** Successfully completed the course with 88.94% (8.89/10), demonstrating proficiency in Python programming fundamentals. [🔗 Certificate](https://github.com/Muhammad-Abubakar147/My-Achievements/blob/main/Sylor%20Acdemy%20Certificate/Sylor%20Academy%20Certificate.pdf)
-
-🧩 **Stanford University – Code in Place X (2026)** 🏅 Successfully Completed Python Programming Course 🔗 [Certificate](https://github.com/Muhammad-Abubakar147/My-Achievements/blob/main/Code%20in%20Place%20X%20Certificate/Muhammad%20Abubakar%2C%20Code%20in%20Place%20X%20Certificate%20of%20Completion.pdf)
-[Linekdin](https://www.linkedin.com/feed/update/urn:li:activity:7529771901406285824/)
+ **[Stanford University](https://online.stanford.edu/free-courses)** **Stanford Code in Place X (2026)** 🏅 Successfully completed Stanford's Python Programming Course, gaining hands-on experience in problem-solving and programming fundamentals. 🔗 [Certificate](https://github.com/Muhammad-Abubakar147/My-Achievements/blob/main/Code%20in%20Place%20X%20Certificate/Muhammad%20Abubakar%2C%20Code%20in%20Place%20X%20Certificate%20of%20Completion.pdf) **Or** [Linekdin](https://www.linkedin.com/feed/update/urn:li:activity:7529771901406285824/)
 <HR>
 
 <!--## 🚀 Featured Projects
