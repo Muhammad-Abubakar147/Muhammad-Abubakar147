@@ -76,7 +76,7 @@ Here are some of the certifications and achievements I have earned. :
 - **@[University Of California Berkely](https://www.berkeley.edu/)** **University of California, Berkeley – CALICO Fall 2026** 🏅 Successfully participated in an international programming competition, collaborating with Team Code Warrior alongside participants from around the world. **[(Linekdin)](https://www.linkedin.com/feed/update/urn:li:activity:7533532640193277952/)**
 <HR>
 
-## 🚀 Featured Projects
+<!--## 🚀 Featured Projects
 
 <div align="center">
 
@@ -98,7 +98,7 @@ Here are some of the certifications and achievements I have earned. :
 | Computer vision project using OpenCV for real-world visual tasks. | Personal developer portfolio showcasing skills, projects & achievements. | AI/ML project exploring intelligent solutions with Python. |
 | [👀 View Project](PROJECT_LINK_7) | [👀 View Project](PROJECT_LINK_8) | [👀 View Project](PROJECT_LINK_9) |
 
-</div> 
+</div>-->
 
 
 # MY Projects 💻
